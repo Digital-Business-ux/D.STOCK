@@ -65,7 +65,13 @@ Rien à télécharger sur l'App Store :
 
 ### Mise à jour
 
-Installer la nouvelle version par-dessus l'ancienne : **les données sont conservées**.
+À partir de la version 1.9.0, les mises à jour sont **automatiques** quand l'appareil a Internet :
+
+- **Windows** : téléchargée en arrière-plan, installée quand personne ne travaille ou au prochain démarrage (base sauvegardée avant).
+- **Android** : téléchargée en Wi-Fi ; une seule autorisation à donner, la première fois.
+- **iPhone** : rien à faire.
+
+Depuis une version plus ancienne, installer une fois la 1.9.0 par-dessus : **les données sont conservées**.
 Toutes les versions : [Releases](https://github.com/Digital-Business-ux/D.STOCK/releases).
 
 ## Offre
