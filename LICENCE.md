@@ -1,6 +1,6 @@
-# Licence d'utilisation de D.STOCK
+# Licence d'utilisation d’OMSIGESTSTOCK
 
-D.STOCK est un logiciel propriétaire. © Dev Russe — tous droits réservés.
+OMSIGESTSTOCK est un logiciel propriétaire. © Dev Russe — tous droits réservés.
 
 - Les fichiers publiés dans ce dépôt (installateur Windows, application Android) peuvent être téléchargés librement.
 - **Leur utilisation est soumise à une licence** délivrée par Dev Russe : essai gratuit de 30 jours, puis

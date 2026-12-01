@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="images/logo.png" width="96" alt="D.STOCK">
+  <img src="images/logo.png" width="96" alt="OMSIGESTSTOCK">
 </p>
 
-<h1 align="center">D.STOCK</h1>
+<h1 align="center">OMSIGESTSTOCK</h1>
 <p align="center"><strong>Votre stock, sous contrôle.</strong><br>
 Gestion de stock et de ventes pour boutiques, magasins, dépôts et grossistes — sur ordinateur et téléphone.</p>
 
 <p align="center">
-  <a href="https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/D.STOCK-Setup-Windows.exe"><img src="https://img.shields.io/badge/Télécharger-Windows-1b7a43?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger pour Windows"></a>
-  <a href="https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/D.STOCK-Android.apk"><img src="https://img.shields.io/badge/Télécharger-Android-d32f2f?style=for-the-badge&logo=android&logoColor=white" alt="Télécharger pour Android"></a>
+  <a href="https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/OMSIGESTSTOCK-Setup-Windows.exe"><img src="https://img.shields.io/badge/Télécharger-Windows-1b7a43?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger pour Windows"></a>
+  <a href="https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/OMSIGESTSTOCK-Android.apk"><img src="https://img.shields.io/badge/Télécharger-Android-d32f2f?style=for-the-badge&logo=android&logoColor=white" alt="Télécharger pour Android"></a>
   <a href="#iphone-et-ipad"><img src="https://img.shields.io/badge/iPhone-depuis_Safari-0e3b24?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone"></a>
 </p>
 
@@ -16,9 +16,9 @@ Gestion de stock et de ventes pour boutiques, magasins, dépôts et grossistes �
 
 ---
 
-<p align="center"><img src="images/tableau-de-bord.png" width="820" alt="Tableau de bord D.STOCK"></p>
+<p align="center"><img src="images/tableau-de-bord.png" width="820" alt="Tableau de bord OMSIGESTSTOCK"></p>
 
-## Ce que fait D.STOCK
+## Ce que fait OMSIGESTSTOCK
 
 | | |
 |---|---|
@@ -39,7 +39,7 @@ Gestion de stock et de ventes pour boutiques, magasins, dépôts et grossistes �
 
 ### Ordinateur Windows (le « serveur » de la boutique)
 
-1. [**Télécharger D.STOCK pour Windows**](https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/D.STOCK-Setup-Windows.exe)
+1. [**Télécharger OMSIGESTSTOCK pour Windows**](https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/OMSIGESTSTOCK-Setup-Windows.exe)
 2. Ouvrir le fichier. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires** › **Exécuter quand même**.
 3. Suivre l'installation (aucun droit administrateur nécessaire), puis saisir la **clé de licence** reçue.
 
@@ -47,8 +47,8 @@ Tout est inclus : rien d'autre à installer. Pas besoin d'Internet au quotidien.
 
 ### Téléphone Android
 
-1. [**Télécharger D.STOCK pour Android**](https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/D.STOCK-Android.apk)
-   (ou scanner le QR code affiché par D.STOCK sur le PC : *Configuration › Application mobile*).
+1. [**Télécharger OMSIGESTSTOCK pour Android**](https://github.com/Digital-Business-ux/D.STOCK/releases/latest/download/OMSIGESTSTOCK-Android.apk)
+   (ou scanner le QR code affiché par OMSIGESTSTOCK sur le PC : *Configuration › Application mobile*).
 2. Ouvrir le fichier et autoriser l'installation « depuis cette source ».
 3. Scanner le QR code de connexion affiché sur le PC.
 
@@ -59,9 +59,9 @@ touchez *« Utiliser ce téléphone comme serveur »*. Les autres téléphones s
 
 Rien à télécharger sur l'App Store :
 
-1. Sur le PC, ouvrir D.STOCK › *Configuration › Application mobile* › section **iPhone et iPad**.
-2. Scanner le QR code avec l'appareil photo de l'iPhone : D.STOCK s'ouvre dans **Safari**.
-3. Toucher **Partager** › **« Sur l'écran d'accueil »** : l'icône D.STOCK s'ouvre ensuite en plein écran, comme une application.
+1. Sur le PC, ouvrir OMSIGESTSTOCK › *Configuration › Application mobile* › section **iPhone et iPad**.
+2. Scanner le QR code avec l'appareil photo de l'iPhone : OMSIGESTSTOCK s'ouvre dans **Safari**.
+3. Toucher **Partager** › **« Sur l'écran d'accueil »** : l'icône OMSIGESTSTOCK s'ouvre ensuite en plein écran, comme une application.
 
 ### Mise à jour
 
@@ -74,7 +74,7 @@ Toutes les versions : [Releases](https://github.com/Digital-Business-ux/D.STOCK/
 |---|:---:|:---:|:---:|
 | **Prix** | **Gratuit 30 jours** | **15 000 FCFA / mois** | **30 000 FCFA / mois** |
 | Toutes les fonctionnalités ci-dessus | ✅ | ✅ | ✅ |
-| Interface | D.STOCK | D.STOCK | **À l'image de votre entreprise** (nom, logo, couleurs) |
+| Interface | OMSIGESTSTOCK | OMSIGESTSTOCK | **À l'image de votre entreprise** (nom, logo, couleurs) |
 | Employés | jusqu'à 50 | jusqu'à 50 | **plus de 50** |
 | Engagement | aucun | au mois | au mois |
 
